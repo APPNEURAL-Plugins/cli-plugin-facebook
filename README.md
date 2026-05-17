@@ -1,4 +1,4 @@
-# @appneural/plugin-facebook
+# @appneural/cli-plugin-facebook
 
 plugin-facebook plugin for APPNEURAL CLI
 
